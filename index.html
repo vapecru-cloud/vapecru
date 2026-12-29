@@ -2,119 +2,214 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Cru. Vape — A breve</title>
-  <meta name="description" content="Cru. Vape, Lecce. Il sito arriva a breve. Riservato ai maggiorenni.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-i2GWmjMDMLC8l+EfpynV67OEtWRFEboRMqemMgRKkHY='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cru. Vape — Negozio di sigarette elettroniche e svapo a Lecce</title>
+  <meta name="description" content="Negozio di sigarette elettroniche e svapo a Lecce, in Viale della Libertà 24: liquidi, aromi e shot scelti al banco con calma. Trova il tuo gusto in 30 secondi.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#084948">
-  <link rel="icon" type="image/png" href="img/icon-512.png">
-  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="img/brand/icon-512.png">
+  <link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
   <link rel="canonical" href="https://vapecru.it/">
-  <meta property="og:title" content="Cru. Vape — A breve">
-  <meta property="og:description" content="Siamo sul pezzo. Lecce.">
+  <meta property="og:title" content="Cru. Vape — Negozio di sigarette elettroniche e svapo a Lecce">
+  <meta property="og:description" content="Negozio di sigarette elettroniche e svapo a Lecce, in Viale della Libertà 24: liquidi, aromi e shot scelti al banco con calma. Trova il tuo gusto in 30 secondi.">
   <meta property="og:url" content="https://vapecru.it/">
-  <meta property="og:image" content="https://vapecru.it/img/og.png">
+  <meta property="og:image" content="https://vapecru.it/img/brand/og.png">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="Cru. Vape">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="geo.region" content="IT-LE">
+  <meta name="geo.placename" content="Lecce">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","@id":"https://vapecru.it/#negozio","name":"Cru. Vape","alternateName":["Cru.","Cru Vape Lecce"],"description":"Negozio di sigarette elettroniche e svapo a Lecce: liquidi, aromi, shot e consulenza al banco.","url":"https://vapecru.it/","logo":"https://vapecru.it/img/brand/icon-512.png","image":"https://vapecru.it/img/brand/og.png","telephone":"+39 342 975 4687","address":{"@type":"PostalAddress","streetAddress":"Viale della Libertà 24","addressLocality":"Lecce","postalCode":"73100","addressRegion":"LE","addressCountry":"IT"},"areaServed":{"@type":"City","name":"Lecce"},"knowsAbout":["sigarette elettroniche","svapo","liquidi per sigaretta elettronica","aromi","shot","mix and vape"],"parentOrganization":{"@type":"Organization","legalName":"CRU. S.R.L.S.","vatID":"IT02819900743","address":{"@type":"PostalAddress","streetAddress":"Via Settimio Severo 62","addressLocality":"Brindisi","postalCode":"72100","addressCountry":"IT"}},"email":"info@vapecru.it","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"13:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"16:00","closes":"20:00"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Cru. Vape","url":"https://vapecru.it/","inLanguage":"it-IT","publisher":{"@id":"https://vapecru.it/#negozio"}}</script>
   <link rel="preload" href="fonts/roboto.woff2" as="font" type="font/woff2" crossorigin>
-  <style>
-    @font-face { font-family: "Roboto"; src: url(fonts/roboto.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
-    @font-face { font-family: "Space Mono"; src: url(fonts/spacemono-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
-    @font-face { font-family: "Space Mono"; src: url(fonts/spacemono-700.woff2) format("woff2"); font-weight: 700; font-display: swap; }
-    :root { --teal:#084948; --crema:#F5EEDD; --grafite:#303030; --giallo:#EABF48; --viola:#A85FD2; --c70:rgba(245,238,221,.7); --c40:rgba(245,238,221,.4); --c15:rgba(245,238,221,.15); }
-    * { box-sizing: border-box; margin: 0; }
-    html, body { height: 100%; }
-    body { background: var(--teal); color: var(--crema); font-family: "Roboto", system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow: hidden; }
-    .mono { font-family: "Space Mono", ui-monospace, monospace; }
-    .pt { display: inline-block; width: .17em; height: .17em; border-radius: 50%; background: var(--viola); margin-left: .04em; }
-
-    /* grana leggera */
-    body::before { content: ""; position: fixed; inset: -50%; pointer-events: none; opacity: .06; z-index: 0;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
-
-    .screen { position: fixed; inset: 0; display: grid; place-items: center; padding: 24px 16px; z-index: 1;
-      transition: opacity .7s ease, visibility .7s; }
-    .screen[hidden] { display: grid; opacity: 0; visibility: hidden; pointer-events: none; }
-    .box { width: min(560px, 100%); text-align: center; }
-
-    /* ingresso 18+ */
-    .gate .logo { width: min(340px, 78vw); height: auto; display: block; margin: 0 auto 36px; }
-    .gate h1 { font-weight: 700; font-size: clamp(22px, 5vw, 28px); letter-spacing: -.02em; line-height: 1.25; }
-    .gate h1 span { display: block; color: var(--c70); font-weight: 400; }
-    .ctas { display: flex; gap: 20px; justify-content: center; align-items: center; margin-top: 32px; flex-wrap: wrap; }
-    .btn { font: 700 13px/1 "Space Mono", monospace; letter-spacing: .06em; text-transform: uppercase; color: var(--grafite);
-      background: var(--giallo); border: 0; border-radius: 999px; padding: 16px 26px; cursor: pointer; transition: transform .2s; }
-    .btn:hover { transform: translateY(-1px); }
-    .btn:focus-visible, .link:focus-visible { outline: 2px solid var(--crema); outline-offset: 3px; }
-    .link { font: 400 13px/1 "Space Mono", monospace; letter-spacing: .06em; text-transform: uppercase; color: var(--crema); text-decoration: none; padding: 14px 6px; }
-    .note { margin-top: 28px; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--c40); }
-    .bye { margin-top: 24px; color: var(--c70); font-size: 15px; }
-
-    /* manutenzione */
-    .soon { grid-template-rows: 1fr auto; }
-    .soon .box { align-self: center; }
-    .tornado { width: clamp(84px, 16vw, 120px); height: auto; display: block; margin: 0 auto 40px; animation: float 6s ease-in-out infinite; }
-    @keyframes float { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-10px) rotate(2deg); } }
-    .kicker { font-size: 12px; letter-spacing: .24em; text-transform: uppercase; color: var(--giallo); }
-    .soon .box { width: min(1100px, 100%); }
-    .soon h2 { font-weight: 900; font-size: clamp(58px, 15.5vw, 190px); letter-spacing: -.055em; line-height: .88; margin: 0; }
-    .wordmark { width: min(200px, 50vw) !important; }
-    .soon p.sub { font-size: clamp(17px, 3.6vw, 20px); color: var(--c70); line-height: 1.45; }
-    .line { margin: 34px auto 0; font-size: 13px; color: var(--c70); display: inline-flex; gap: 8px; align-items: center;
-      border: 1px solid var(--c15); border-radius: 999px; padding: 10px 16px; }
-    .line i { width: 7px; height: 7px; border-radius: 50%; background: var(--viola); animation: blink 1.6s ease-in-out infinite; }
-    @keyframes blink { 50% { opacity: .2; } }
-    .wordmark { width: min(260px, 64vw); height: auto; display: block; margin: 0 auto 14px; opacity: .9; }
-    footer { width: 100%; text-align: center; font-size: 11px; line-height: 1.6; color: var(--c40); letter-spacing: .04em; padding-bottom: env(safe-area-inset-bottom); }
-
-    .in > * { opacity: 0; transform: translateY(14px); animation: up .9s cubic-bezier(.2,.7,.2,1) forwards; }
-    .in > *:nth-child(2) { animation-delay: .12s; } .in > *:nth-child(3) { animation-delay: .24s; }
-    .in > *:nth-child(4) { animation-delay: .36s; } .in > *:nth-child(5) { animation-delay: .48s; }
-    @keyframes up { to { opacity: 1; transform: none; } }
-    @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } .in > * { opacity: 1; transform: none; } }
-  </style>
+  <script>var d=document.documentElement;d.classList.add("js");try{if(localStorage.getItem("cru.18")!=="si")d.classList.add("g18")}catch(e){d.classList.add("g18")}</script>
+  <link rel="stylesheet" href="css/cru.css?v=109">
 </head>
 <body>
-  <section class="screen gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-t">
-    <div class="box in">
-      <img class="logo" src="img/TORNADO+VAPE+CRU_PANNA.svg" alt="Cru. Vape">
-      <h1 id="gate-t">Qui si parla di svapo.<span>Si entra solo da maggiorenni.</span></h1>
-      <div class="ctas">
-        <button class="btn" type="button" id="yes">Ho 18 anni o più</button>
-        <a class="link" href="#" id="no">Esci ›</a>
-      </div>
-      <p class="note mono">Vietato ai minori di 18 anni</p>
-      <p class="bye" id="bye" hidden>Ci vediamo quando avrai 18 anni.</p>
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+  <header class="nav" id="nav">
+    <div class="nav-in">
+      <button class="burger" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
+      <nav class="links" aria-label="Pagine">
+        <a href="storia.html">Chi siamo</a>
+        <a href="#quiz" data-spy="quiz">Il tuo cru</a>
+        <a href="#dove" data-spy="dove">Orari</a>
+        <a href="journal.html">News</a>
+        <a href="contatti.html">Contatti</a>
+      </nav>
+      <a class="login" href="area.html">Login</a>
     </div>
-  </section>
+  </header>
 
-  <main class="screen soon" id="soon" hidden>
-    <div class="box">
-      <div class="in" id="soon-in">
-        <img class="tornado" src="img/TORNADO_PANNA.svg" alt="">
-        <h2>A breve<br>sul pezzo<i class="pt"></i></h2>
+  <div class="drawer" id="drawer" hidden>
+    <nav aria-label="Menu"><a href="storia.html">Chi siamo</a><a href="#quiz">Il tuo cru</a><a href="#dove">Orari</a><a href="journal.html">News</a><a href="contatti.html">Contatti</a><a href="area.html">Login</a></nav>
+  </div>
+
+  <div id="contenuto" tabindex="-1"></div>
+  <main id="top" tabindex="-1">
+    <!-- 1 · HEADER: foto del negozio, logo, indirizzo, due azioni -->
+    <section class="hero" id="hero" aria-label="Cru. Vape">
+      <video class="bg" id="bgv" poster="media/negozio-fermo.jpg" muted loop playsinline autoplay preload="none" aria-hidden="true" data-sources="media/negozio-web.mp4|video/mp4"></video>
+      <div class="shade"></div>
+      <div class="hero-in">
+        <h1><img class="mark" src="img/brand/TORNADO+VAPE+CRU_PANNA.svg" alt="Cru. Vape — negozio di sigarette elettroniche a Lecce" width="765" height="133"></h1>
+        <p class="kind">Negozio di sigarette elettroniche</p>
+        <p class="addr">Viale della Libertà 24, Lecce</p>
+        <div class="ctas">
+          <a class="btn" href="#quiz">Trova il tuo cru</a>
+          <a class="btn ghost" href="area.html">Login</a>
+        </div>
       </div>
-    </div>
-    <footer class="mono">
-      <img class="wordmark" src="img/TORNADO+VAPE+CRU_PANNA.svg" alt="Cru. Vape">
-      © <span id="y">2026</span> Cru. Vape · Lecce · Riservato ai maggiorenni
-    </footer>
+      <a class="cue" href="#portale" aria-label="Scorri giù"><i></i></a>
+    </section>
+
+    <!-- 2 · IL PUNTO: arriva da destra, si apre al centro, dentro il viola il significato di cru -->
+    <section class="portal" id="portale">
+      <div class="stick">
+        <h2 class="pre">Tutto parte<br>da un punto</h2>
+        <div class="disc" aria-hidden="true"></div>
+        <div class="post">
+          <h2><span lang="fr">“Le Cru<span class="stretto">.</span>”</span></h2>
+          <p>Il singolo vigneto che dà a un vino qualità uniche.</p>
+          <p>Per Cru. è la scelta del gusto giusto.</p>
+          <p class="crew">E Cru. suona come <strong lang="en">crew</strong>: la community che trovi in negozio.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · IL TUO CRU -->
+    <section class="sec light" id="quiz" data-mira="qz">
+      <div class="quiz-in">
+        <header class="sec-head">
+          <p class="eyebrow">Trova il tuo cru in 30 secondi</p>
+          <h2>Tre domande.<br>Un punto di partenza.</h2>
+        </header>
+        <div class="quiz" id="qz">
+          <div class="domande">
+          <div class="q on" data-k="m"><div class="testa"><p class="step-n">1 di 3</p><h3 tabindex="-1">Il tuo momento perfetto?</h3></div>
+            <div class="opts"><button type="button" data-v="mattina">Mattina, con il caffè</button><button type="button" data-v="pranzo">Dopo pranzo</button><button type="button" data-v="sera">Sera, sul divano</button><button type="button" data-v="giro">In giro, sempre</button></div></div>
+          <div class="q" data-k="g"><div class="testa"><p class="step-n">2 di 3</p><h3 tabindex="-1">Cosa ti piace sentire?</h3></div>
+            <div class="opts"><button type="button" data-v="fresco">Fresco e pulito</button><button type="button" data-v="agrumi">Agrumi, frizzante</button><button type="button" data-v="frutta">Frutta, tanta</button><button type="button" data-v="dolce">Dolce e cremoso</button><button type="button" data-v="goloso">Goloso, da dessert</button><button type="button" data-v="deciso">Deciso e caldo</button></div>
+            <button type="button" class="back" data-back>‹ Indietro</button></div>
+          <div class="q" data-k="d"><div class="testa"><p class="step-n">3 di 3</p><h3 tabindex="-1">Da dove arrivi?</h3></div>
+            <div class="opts"><button type="button" data-v="sigarette">Sigarette classiche</button><button type="button" data-v="scaldato">Tabacco scaldato</button><button type="button" data-v="svapo">Svapo già</button><button type="button" data-v="curioso">Sono solo curioso</button></div>
+            <button type="button" class="back" data-back>‹ Indietro</button></div>
+          <div class="q res" aria-live="polite"><p class="step-n">Il tuo cru potrebbe essere</p><div class="big" id="qr" tabindex="-1">—</div>
+            <p class="res-note" id="qn"></p>
+            <div class="ctas"><button type="button" class="btn" id="qo">Scopri i liquidi</button><button type="button" class="link" id="qa">Rifai il test <span>›</span></button></div></div>
+          </div>
+          <div class="flood" aria-hidden="true"></div>
+          <canvas class="impronta" id="impronta" aria-hidden="true"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 · DOVE E QUANDO -->
+    <section class="sec light" id="dove">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow">Dove e quando</p>
+          <h2><span id="st">Aperto</span><i class="pt"></i></h2>
+          <p class="sub" id="sn">Lunedì – Sabato, 9:00–13:00 e 16:00–20:00.</p>
+        </header>
+        <div class="where" id="sign">
+          <div class="where-addr">
+            <p class="k">Indirizzo</p>
+            <p class="v">Viale della Libertà 24<br>Lecce</p>
+            <div class="ctas left">
+              <a class="btn teal" id="wa" href="https://wa.me/393429754687" target="_blank" rel="noopener noreferrer">Scrivici su WhatsApp</a>
+            </div>
+          </div>
+          <div class="where-hours">
+            <p class="k">Orari</p>
+            <div class="giornata" id="giornata" aria-hidden="true"></div>
+            <table id="hours"><tbody></tbody></table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · JOURNAL: anteprima a blocchi, porta a Svapo News -->
+    <section class="sec light" id="journal">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow">Journal</p>
+          <h2>Svapo News</h2>
+        </header>
+        <div class="rail-wrap">
+          <div class="rail-nav"><button class="rail-btn prev" type="button" aria-label="Notizie precedenti">‹</button><button class="rail-btn next" type="button" aria-label="Notizie successive">›</button></div>
+          <div class="rail" id="rail">
+          <a class="card" href="journal-accise-liquidi.html">
+            <span class="cover"><img src="img/news/accise-liquidi.jpg" srcset="img/news/accise-liquidi-640.jpg 640w, img/news/accise-liquidi.jpg 1200w" sizes="(min-width:760px) 400px, 82vw" alt="" width="1200" height="675" loading="lazy" decoding="async"></span>
+            <span class="kick">Normativa · 12 novembre 2026 · 2 min</span>
+            <h3>Accise sui liquidi: più tasse dal 2026, e un nuovo scalino potrebbe arrivare a luglio 2027</h3>
+          </a>
+          <a class="card" href="journal-giovani-pubblicita.html">
+            <span class="cover"><img src="img/news/giovani-pubblicita.jpg" srcset="img/news/giovani-pubblicita-640.jpg 640w, img/news/giovani-pubblicita.jpg 1200w" sizes="(min-width:760px) 400px, 82vw" alt="" width="1200" height="675" loading="lazy" decoding="async"></span>
+            <span class="kick">Giovani · 16 dicembre 2026 · 2 min</span>
+            <h3>Pubblicità di e-cig sui social: l&#x27;indagine di Altroconsumo sui ragazzi</h3>
+          </a>
+          <a class="card" href="journal-accise-europa.html">
+            <span class="cover"><img src="img/news/accise-europa.jpg" srcset="img/news/accise-europa-640.jpg 640w, img/news/accise-europa.jpg 1200w" sizes="(min-width:760px) 400px, 82vw" alt="" width="1200" height="675" loading="lazy" decoding="async"></span>
+            <span class="kick">Europa · 8 dicembre 2026 · 1 min</span>
+            <h3>Accise, intesa in Europa: arriva una tassa minima anche sui liquidi</h3>
+          </a>
+          <a class="card" href="journal-iss-passi.html">
+            <span class="cover"><img src="img/news/iss-passi.jpg" srcset="img/news/iss-passi-640.jpg 640w, img/news/iss-passi.jpg 1200w" sizes="(min-width:760px) 400px, 82vw" alt="" width="1200" height="675" loading="lazy" decoding="async"></span>
+            <span class="kick">Dati · ottobre 2026 · 1 min</span>
+            <h3>Dieci anni di cambiamenti: in Italia cresce chi usa solo dispositivi elettronici</h3>
+          </a>
+          <a class="card" href="journal-eurostat.html">
+            <span class="cover"><img src="img/news/eurostat.jpg" srcset="img/news/eurostat-640.jpg 640w, img/news/eurostat.jpg 1200w" sizes="(min-width:760px) 400px, 82vw" alt="" width="1200" height="675" loading="lazy" decoding="async"></span>
+            <span class="kick">Dati · 29 agosto 2026 · 1 min</span>
+            <h3>In Europa uno su sei fuma o svapa ogni giorno. L&#x27;Italia è sotto la media</h3>
+          </a>
+          <a class="card" href="journal-belgio-aromi.html">
+            <span class="cover"><img src="img/news/belgio-aromi.jpg" srcset="img/news/belgio-aromi-640.jpg 640w, img/news/belgio-aromi.jpg 1200w" sizes="(min-width:760px) 400px, 82vw" alt="" width="1200" height="675" loading="lazy" decoding="async"></span>
+            <span class="kick">Mondo · 30 aprile 2026 · 1 min</span>
+            <h3>Belgio: dopo le usa e getta, il governo vuole vietare gli aromi</h3>
+          </a>
+          <a class="card" href="journal-mercato-irregolare.html">
+            <span class="cover"><img src="img/news/mercato-irregolare.jpg" srcset="img/news/mercato-irregolare-640.jpg 640w, img/news/mercato-irregolare.jpg 1200w" sizes="(min-width:760px) 400px, 82vw" alt="" width="1200" height="675" loading="lazy" decoding="async"></span>
+            <span class="kick">Mercato · 13 marzo 2026 · 1 min</span>
+            <h3>Quasi metà delle sigarette elettroniche vendute in Europa non è in regola</h3>
+          </a>
+          <a class="card" href="journal-bustine-nicotina.html">
+            <span class="cover"><img src="img/news/bustine-nicotina.jpg" srcset="img/news/bustine-nicotina-640.jpg 640w, img/news/bustine-nicotina.jpg 1200w" sizes="(min-width:760px) 400px, 82vw" alt="" width="1200" height="675" loading="lazy" decoding="async"></span>
+            <span class="kick">Normativa · 11 febbraio 2026 · 1 min</span>
+            <h3>Bustine di nicotina: tetto di 16,6 mg e stop alle vendite online</h3>
+          </a>
+          </div>
+        </div>
+        <div class="ctas"><a class="btn" href="journal.html">Leggi tutte le news</a></div>
+      </div>
+    </section>
   </main>
 
-  <script>
-    (function () {
-      var KEY = "cru18", gate = document.getElementById("gate"), soon = document.getElementById("soon");
-      document.getElementById("y").textContent = new Date().getFullYear();
-      function ok() { try { return Date.now() - (+localStorage.getItem(KEY) || 0) < 30 * 864e5; } catch (e) { return false; } }
-      function open() { gate.hidden = true; soon.hidden = false; }
-      if (ok()) { gate.hidden = true; soon.hidden = false; } else { document.getElementById("yes").focus(); }
-      document.getElementById("yes").addEventListener("click", function () {
-        try { localStorage.setItem(KEY, Date.now()); } catch (e) {}
-        open();
-      });
-      document.getElementById("no").addEventListener("click", function (e) {
-        e.preventDefault(); document.getElementById("bye").hidden = false;
-        setTimeout(function () { location.href = "https://www.google.com"; }, 1400);
-      });
-    })();
-  </script>
+  <nav class="dock" id="dock" aria-label="Scorciatoie">
+    <a href="#quiz" data-spy="quiz">Il tuo cru</a><a href="#dove" data-spy="dove">Orari</a><a href="#journal" data-spy="journal">News</a>
+  </nav>
+
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="I liquidi per te" hidden>
+    <div class="page"><button type="button" class="x" aria-label="Chiudi">✕</button><div id="sc"></div></div>
+  </div>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-top">
+        <a class="brand big" href="index.html"><img src="img/brand/TORNADO+VAPE+CRU_PANNA.svg" alt="Cru. Vape"></a>
+        <nav aria-label="Pagine"><a href="storia.html">Chi siamo</a><a href="index.html#quiz">Il tuo cru</a><a href="index.html#dove">Orari</a><a href="journal.html">News</a><a href="contatti.html">Contatti</a><a href="area.html">Login</a><a href="privacy.html">Privacy</a></nav>
+      </div>
+      <p class="legal">© <span data-year></span> CRU. S.R.L.S. · Negozio: Viale della Libertà 24, Lecce · Sede legale: Via Settimio Severo 62, 72100 Brindisi · P.IVA 02819900743 · Registro Imprese di Brindisi · Capitale sociale € 20,00 interamente versato</p>
+      <p class="legal">Riservato ai maggiorenni. I prodotti con nicotina si acquistano solo in negozio: questo sito non vende prodotti. <a href="privacy.html">Informativa privacy</a></p>
+    </div>
+  </footer>
+  <script src="js/site.js?v=109"></script>
+  <script src="js/impronta.js?v=109"></script>
+  <script src="js/liquidi.js?v=109"></script>
+  <script src="js/home.js?v=109"></script>
 </body>
 </html>
