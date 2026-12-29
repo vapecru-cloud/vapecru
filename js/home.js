@@ -40,11 +40,11 @@ const WHATSAPP = "393429754687";
 })();
 
 /* Il punto: si muove da subito, appena compare "Tutto parte da un punto": entra da destra e scorre verso il centro mentre la frase scivola a sinistra;
-   arrivato al centro si apre fino a riempire lo schermo di viola e appare la scritta.
+   arrivato al centro si apre fino a riempire lo schermo di viola e appare la scritta. Alla fine il viola sfuma nella crema della sezione dopo.
    È un cerchio ritagliato (clip-path), non un cerchio enorme rimpicciolito: resta tondo e nitido a ogni grandezza.
    Con il dito segue lo scorrimento senza ritardo; con la rotella del computer un piccolo inseguimento lo rende morbido. */
 (function portale() {
-  const portal = $("#portale"), stick = $(".stick", portal), disc = $(".disc", portal), pre = $(".pre", portal), post = $(".post", portal);
+  const portal = $("#portale"), stick = $(".stick", portal), disc = $(".disc", portal), alba = $(".alba", portal), pre = $(".pre", portal), post = $(".post", portal);
   if (reduce) return;
   const inout = (t) => (t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2);
   const out = (t) => t + 0.35 * t * (1 - t);                    // parte subito, a velocità costante, e rallenta appena al centro
@@ -52,27 +52,29 @@ const WHATSAPP = "393429754687";
   const dito = matchMedia("(pointer: coarse)").matches;
   let m = {}, cur = 0, target = 0, raf = 0;
   const measure = () => {
-    const W = stick.offsetWidth, H = stick.offsetHeight, vh = innerHeight;
-    const start = portal.offsetTop + H / 2 - vh;                  // la frase sta entrando dal basso: il punto parte adesso
-    const len = portal.offsetHeight - H;                           // tratto in cui la sezione resta ferma
-    const total = portal.offsetTop + len - start;
+    const W = stick.offsetWidth, S = stick.offsetHeight, H = S / 1.18, vh = innerHeight; // H: lo schermo con la barra di Safari chiusa
+    const cy = pre.offsetTop;                                       // il centro della scena
+    const start = portal.offsetTop + cy - vh;                  // la frase sta entrando dal basso: il punto parte adesso
+    const fine = portal.offsetHeight - H;                          // qui la sezione dopo si affaccia dal basso: il viola è già diventato crema
+    const total = portal.offsetTop + fine - start;
     const at = (px) => clamp((portal.offsetTop - start + px) / total); // punto del percorso, in pixel dopo il blocco
     const r0 = clamp(W * 0.045, 14, 22);
-    m = { start, total, W, H, r0, R: Math.hypot(W, H) / 2 + 4,
+    m = { start, total, W, r0, cy, R: Math.hypot(W / 2, Math.max(cy, S - cy)) + 4,
       x0: W + r0 + 2, out: W / 2 + pre.offsetWidth / 2 + 40,
-      arriva: at(len * 0.32), apre: at(len * 0.78), scritta0: at(len * 0.5), scritta1: at(len * 0.72) };
+      arriva: at(H * 0.38), scritta0: at(H * 0.56), scritta1: at(H * 0.8), apre: at(H * 0.9), via0: at(H * 1.08), via1: at(H * 1.27), alba0: at(H * 1.08), alba1: at(H * 1.4) };
   };
   const draw = (p) => {
     const mv = seg(p, 0, m.arriva, out);                           // il punto si muove da subito, poi rallenta al centro
     const g = seg(p, m.arriva * 0.96, m.apre);                     // al centro si apre
     const r = m.r0 + (m.R - m.r0) * g * g;
     const x = m.x0 + (m.W / 2 - m.x0) * mv;
-    disc.style.clipPath = `circle(${r.toFixed(1)}px at ${x.toFixed(1)}px 50%)`;
+    disc.style.clipPath = `circle(${r.toFixed(1)}px at ${x.toFixed(1)}px ${m.cy.toFixed(1)}px)`;
     disc.style.visibility = x - r >= m.W ? "hidden" : "visible";   // finché il punto è fuori schermo non esiste nemmeno per Safari
     pre.style.transform = `translate3d(${(-mv * m.out).toFixed(1)}px, 0, 0)`;   // la frase scivola a sinistra insieme al punto: non si toccano mai
     pre.style.opacity = (1 - seg(p, m.arriva * 0.6, m.arriva)).toFixed(3);
     const q = seg(p, m.scritta0, m.scritta1);
-    post.style.opacity = q.toFixed(3);
+    post.style.opacity = (q * (1 - seg(p, m.via0, m.via1, (t) => t))).toFixed(3);
+    alba.style.opacity = seg(p, m.alba0, m.alba1, (t) => t * t * (3 - 2 * t)).toFixed(3);
     post.style.transform = `translate3d(0, ${((1 - q) * 24).toFixed(1)}px, 0)`;
   };
   const pos = () => clamp((scrollY - m.start) / m.total);
