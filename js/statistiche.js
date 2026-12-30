@@ -110,8 +110,8 @@
     b = document.createElement("section");
     b.className = "stat"; b.setAttribute("aria-labelledby", "stat-t");
     b.innerHTML = `<button type="button" class="stat-x" data-no aria-label="Chiudi senza accettare">✕</button>
-      <h2 id="stat-t" tabindex="-1">Possiamo contare la tua visita?</h2>
-      <p>Usiamo Google Analytics per capire quali pagine ti servono. Usa dei cookie e parte solo se accetti. <a href="${location.pathname.includes("/privacy") ? "#cookie" : "/privacy.html#cookie"}">Leggi l'informativa</a></p>
+      <h2 id="stat-t" tabindex="-1">Accetti i cookie?</h2>
+      <p>Usiamo strumenti, anche di terze parti, per analizzare il traffico e migliorare la tua esperienza. <a href="${location.pathname.includes("/privacy") ? "#cookie" : "/privacy.html#cookie"}">Leggi l'informativa</a></p>
       <div><button type="button" class="btn no" data-no>Rifiuta</button><button type="button" class="btn" data-si>Accetta</button></div>`;
     document.body.appendChild(b);
     b.addEventListener("click", (e) => {
