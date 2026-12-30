@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-i2GWmjMDMLC8l+EfpynV67OEtWRFEboRMqemMgRKkHY='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-i2GWmjMDMLC8l+EfpynV67OEtWRFEboRMqemMgRKkHY=' https://www.googletagmanager.com/gtag/js; style-src 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; media-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'">
   <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Informativa privacy — Cru. Vape</title>
@@ -24,7 +24,7 @@
   <meta name="geo.placename" content="Lecce">
   <link rel="preload" href="fonts/roboto.woff2" as="font" type="font/woff2" crossorigin>
   <script>var d=document.documentElement;d.classList.add("js");try{if(localStorage.getItem("cru.18")!=="si")d.classList.add("g18")}catch(e){d.classList.add("g18")}</script>
-  <link rel="stylesheet" href="css/cru.css?v=110">
+  <link rel="stylesheet" href="css/cru.css?v=111">
 </head>
 <body>
   <a class="salta" href="#contenuto">Vai al contenuto</a>
@@ -52,7 +52,7 @@
     <header class="page-head wrap">
       <p class="eyebrow">Privacy</p>
       <h1>Informativa privacy</h1>
-      <p class="sub">Come trattiamo i dati di chi visita vapecru.it e di chi ci scrive. Ai sensi degli articoli 13 e 14 del Regolamento (UE) 2016/679 (GDPR) e del D.Lgs. 196/2003. Versione 3 del 29 dicembre 2026.</p>
+      <p class="sub">Come trattiamo i dati di chi visita vapecru.it e di chi ci scrive. Ai sensi degli articoli 13 e 14 del Regolamento (UE) 2016/679 (GDPR) e del D.Lgs. 196/2003. Versione 4 del 30 dicembre 2026.</p>
     </header>
     <section class="sec flush">
       <div class="prose">
@@ -60,8 +60,8 @@
           <h2>In breve</h2>
           <ul>
             <li>Puoi usare tutto il sito senza darci nessun dato e senza registrarti.</li>
-            <li>Nessun cookie, nessuna statistica, nessuna pubblicità, nessuna profilazione.</li>
-            <li>Le risposte del test restano sul tuo telefono o computer: noi non le vediamo.</li>
+            <li>Nessuna pubblicità e nessuna profilazione. Le statistiche di Google Analytics partono solo se le accetti.</li>
+            <li>Puoi fare il test senza dirci chi sei. Se rifiuti le statistiche, le risposte restano sul tuo telefono o computer.</li>
             <li>Conosciamo i tuoi dati solo se ce li dai tu: scrivendoci, chiamandoci o registrandoti in negozio.</li>
             <li>Per qualsiasi richiesta: <a href="mailto:info@vapecru.it">info@vapecru.it</a>.</li>
           </ul>
@@ -74,6 +74,7 @@
         <h2>2. Quali dati trattiamo, perché e per quanto</h2>
         <ul>
           <li><b>Quando visiti il sito.</b> Il servizio che ospita le pagine registra l'indirizzo IP di chi le apre, per motivi di sicurezza. Noi non vediamo questi dati e non li usiamo per riconoscerti. Base giuridica: legittimo interesse a tenere il sito sicuro e funzionante (art. 6.1.f GDPR). Durata: quella stabilita dal fornitore, indicata nella sua informativa.</li>
+          <li><b>Se accetti le statistiche.</b> Google Analytics ci dice quali pagine vengono aperte, quanto si scorre, quali link e tasti vengono toccati, da quale sito o ricerca si arriva, il tipo di dispositivo e la zona approssimativa. Ci serve a capire cosa funziona e a migliorare il sito. Vediamo numeri, non il tuo nome. Base giuridica: il tuo consenso (art. 6.1.a GDPR e art. 122 del D.Lgs. 196/2003), che puoi ritirare quando vuoi. Durata: 14 mesi dalla tua ultima visita, poi restano solo totali che non riguardano una persona.</li>
           <li><b>Quando ci scrivi su WhatsApp o per email.</b> Riceviamo il tuo numero o indirizzo, il nome che hai scelto di mostrare e quello che ci scrivi. Li usiamo solo per risponderti e, se lo chiedi, per tenerti da parte un prodotto. Base giuridica: la tua richiesta (art. 6.1.b GDPR). Durata: il tempo che serve a seguirti, e al massimo 12 mesi dall'ultimo messaggio.</li>
           <li><b>Quando ci chiami.</b> Vediamo il numero da cui chiami e lo usiamo solo per risponderti o richiamarti. Base giuridica: la tua richiesta (art. 6.1.b GDPR).</li>
           <li><b>Quando ti registri in negozio.</b> Dal sito non ci si registra. Se ce lo chiedi al banco raccogliamo nome, cognome, email, telefono se vuoi darcelo, i punti della tessera e i gusti che preferisci. Li usiamo per gestire la tua tessera. Base giuridica: il servizio che ci chiedi (art. 6.1.b GDPR). Per mandarti novità serve un consenso separato, che puoi ritirare quando vuoi (art. 6.1.a GDPR). Durata: finché non chiedi di cancellarli, e al massimo 24 mesi dall'ultimo utilizzo della tessera.</li>
@@ -82,33 +83,41 @@
         <p>Non sei obbligato a darci nessun dato. Se non vuoi scriverci puoi usare il sito lo stesso, oppure passare in negozio.</p>
 
         <h2>3. Il test “Trova il tuo cru”</h2>
-        <p>Le tre risposte vengono elaborate dal tuo browser, sul tuo dispositivo. Non vengono salvate né inviate a noi, e spariscono quando chiudi o ricarichi la pagina.</p>
-        <p>Se tocchi “Prenota su WhatsApp” si apre WhatsApp con un messaggio già scritto, che contiene il gusto e i liquidi consigliati. Puoi modificarlo, e parte solo se lo invii tu.</p>
+        <p>Le tre risposte vengono elaborate dal tuo browser, sul tuo dispositivo, e spariscono quando chiudi o ricarichi la pagina.</p>
+        <p>Se hai accettato le statistiche, Google Analytics riceve le risposte alle prime due domande e il gusto consigliato alla fine. La risposta alla terza, “Da dove arrivi?”, non la inviamo. Se hai rifiutato, non inviamo niente.</p>
+        <p>Se tocchi “Prenota su WhatsApp” si apre WhatsApp con un messaggio già scritto, che contiene il gusto e i liquidi consigliati. Puoi modificarlo, e parte solo se lo invii tu. Il testo del messaggio non finisce mai nelle statistiche.</p>
 
-        <h2>4. Cookie e memoria del browser</h2>
-        <p>Il sito non usa cookie. Per questo non vedi un banner da accettare.</p>
-        <p>Salviamo una sola informazione nella memoria del tuo browser: che hai confermato di avere almeno 18 anni, così non te lo chiediamo a ogni visita. È uno strumento tecnico necessario, per il quale la legge non richiede il consenso (art. 122 del D.Lgs. 196/2003). Resta sul tuo dispositivo, non arriva a noi, e puoi cancellarla quando vuoi dalle impostazioni del browser.</p>
+        <h2 id="cookie">4. Cookie e memoria del browser</h2>
+        <p><b>Sempre, senza cookie.</b> Salviamo nella memoria del tuo browser due informazioni: che hai confermato di avere almeno 18 anni e se hai accettato o rifiutato le statistiche. Così non te lo chiediamo a ogni visita. Sono strumenti tecnici necessari, per i quali la legge non richiede il consenso (art. 122 del D.Lgs. 196/2003). Restano sul tuo dispositivo e puoi cancellarle dalle impostazioni del browser.</p>
+        <p><b>Solo se accetti.</b> Google Analytics salva due cookie:</p>
+        <ul>
+          <li><b>_ga</b>: distingue un visitatore dall'altro con un numero casuale. Dura fino a 12 mesi dall'ultima visita.</li>
+          <li><b>_ga_82VTJHV94Q</b>: tiene insieme le pagine di una stessa visita. Dura fino a 12 mesi dall'ultima visita.</li>
+        </ul>
+        <p>Se rifiuti o chiudi la domanda, questi cookie non vengono salvati e il sito funziona allo stesso modo. Ti richiediamo la scelta dopo 12 mesi.</p>
+        <p>Puoi cambiare idea quando vuoi: <button type="button" class="scelte" data-scelte>apri le preferenze cookie</button>. Trovi lo stesso tasto in fondo a ogni pagina. Se ritiri il consenso cancelliamo subito i cookie di Google.</p>
 
         <h2>5. Chi può vedere i dati</h2>
         <p>Solo il personale autorizzato di Cru. e i servizi che usiamo per il sito e per i messaggi:</p>
         <ul>
           <li><b>GitHub</b> (GitHub, Inc., Stati Uniti, e GitHub B.V., Paesi Bassi) ospita le pagine del sito e registra gli indirizzi IP come titolare autonomo. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer nofollow">Informativa di GitHub ›</a></li>
+          <li><b>Google Ireland Limited</b>, Irlanda, gestisce Google Analytics per nostro conto, come responsabile del trattamento (art. 28 GDPR), solo se accetti le statistiche. Google dichiara di non registrare l'indirizzo IP di chi si collega dall'Unione europea. Abbiamo disattivato la condivisione dei dati con Google per altri scopi e le funzioni pubblicitarie. <a href="https://policies.google.com/privacy?hl=it" target="_blank" rel="noopener noreferrer nofollow">Informativa di Google ›</a></li>
           <li><b>Aruba S.p.A.</b>, Italia, gestisce la nostra casella email. <a href="https://www.aruba.it/documents/tc-files/it/11_it_privacy_policy_aruba_spa.aspx" target="_blank" rel="noopener noreferrer nofollow">Informativa di Aruba ›</a></li>
           <li><b>WhatsApp Ireland Limited</b>, Irlanda, gestisce i messaggi che ci mandi su WhatsApp. <a href="https://www.whatsapp.com/legal/privacy-policy-eea" target="_blank" rel="noopener noreferrer nofollow">Informativa di WhatsApp ›</a></li>
         </ul>
         <p>Possiamo dover comunicare dei dati alle autorità, quando la legge lo prevede. Non vendiamo e non cediamo i tuoi dati a nessuno.</p>
 
         <h2>6. Dati fuori dall'Unione europea</h2>
-        <p>GitHub e WhatsApp possono trattare dati anche negli Stati Uniti. GitHub aderisce al Data Privacy Framework tra Unione europea e Stati Uniti, che la Commissione europea ha riconosciuto adeguato (art. 45 GDPR). Per WhatsApp valgono le garanzie indicate nella sua informativa.</p>
+        <p>GitHub, WhatsApp e, se accetti le statistiche, Google possono trattare dati anche negli Stati Uniti. GitHub e Google aderiscono al Data Privacy Framework tra Unione europea e Stati Uniti, che la Commissione europea ha riconosciuto adeguato (art. 45 GDPR). Per WhatsApp valgono le garanzie indicate nella sua informativa.</p>
 
         <h2>7. Link ad altri siti</h2>
-        <p>Il sito non carica nulla da siti esterni mentre lo leggi. Se tocchi un link, per esempio le indicazioni su Google Maps o la fonte di una notizia, passi a un altro sito, che tratta i tuoi dati secondo la propria informativa.</p>
+        <p>Il sito non carica nulla da siti esterni mentre lo leggi, a parte Google Analytics se lo hai accettato. Se tocchi un link, per esempio le indicazioni su Google Maps o la fonte di una notizia, passi a un altro sito, che tratta i tuoi dati secondo la propria informativa.</p>
 
         <h2>8. Solo maggiorenni</h2>
         <p>Il sito è riservato a chi ha almeno 18 anni. Se ci accorgiamo di avere ricevuto dati di un minore li cancelliamo.</p>
 
         <h2>9. Come li proteggiamo</h2>
-        <p>Le pagine viaggiano solo su connessione protetta (HTTPS) e il sito può caricare solo i propri file. Ai messaggi accede soltanto chi deve risponderti. Non prendiamo decisioni automatiche che ti riguardano (art. 22 GDPR): il test è un suggerimento, e non sappiamo chi lo fa.</p>
+        <p>Le pagine viaggiano solo su connessione protetta (HTTPS) e il sito può caricare solo i propri file e, se lo accetti, il codice di Google Analytics. Ai messaggi accede soltanto chi deve risponderti. Non prendiamo decisioni automatiche che ti riguardano (art. 22 GDPR): il test è un suggerimento, e non sappiamo chi lo fa.</p>
 
         <h2>10. I tuoi diritti</h2>
         <p>Puoi chiederci in qualsiasi momento di:</p>
@@ -135,9 +144,10 @@
         <nav aria-label="Pagine"><a href="storia.html">Chi siamo</a><a href="index.html#quiz">Il tuo cru</a><a href="index.html#dove">Orari</a><a href="journal.html">News</a><a href="contatti.html">Contatti</a><a href="area.html">Login</a><a href="privacy.html">Privacy</a></nav>
       </div>
       <p class="legal">© <span data-year></span> CRU. S.R.L.S. · Negozio: Viale della Libertà 24, Lecce · Sede legale: Via Settimio Severo 62, 72100 Brindisi · P.IVA 02819900743 · Registro Imprese di Brindisi, REA BR-263160 · Capitale sociale € 20,00 interamente versato</p>
-      <p class="legal">Riservato ai maggiorenni. I prodotti con nicotina si acquistano solo in negozio: questo sito non vende prodotti. <a href="privacy.html">Informativa privacy</a></p>
+      <p class="legal">Riservato ai maggiorenni. I prodotti con nicotina si acquistano solo in negozio: questo sito non vende prodotti. <a href="privacy.html">Informativa privacy</a> · <button type="button" class="scelte" data-scelte>Preferenze cookie</button></p>
     </div>
   </footer>
-  <script src="js/site.js?v=110"></script>
+  <script src="js/site.js?v=111"></script>
+  <script src="js/statistiche.js?v=111"></script>
 </body>
 </html>
