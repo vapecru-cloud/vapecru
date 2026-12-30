@@ -316,6 +316,19 @@ body.locked .dock { transform: translate(-50%, 160%); }
 .agegate p { font-size: clamp(22px, 2.6vw, 34px); font-weight: 600; letter-spacing: -.025em; line-height: 1.22; margin-bottom: 34px; }
 .agegate .ctas { justify-content: center; }
 
+/* --- statistiche: la domanda, sotto agli occhi ma senza bloccare la pagina --- */
+.stat { position: fixed; z-index: 56; left: 12px; right: 12px; bottom: calc(env(safe-area-inset-bottom) + 12px); padding: 20px; border-radius: var(--riq); background: var(--grafite); color: var(--crema); }
+.stat h2 { font-size: 21px; line-height: 1.15; letter-spacing: -.025em; padding-right: 40px; outline: 0; }
+.stat p { margin: 8px 0 16px; font-size: 15px; line-height: 1.42; color: var(--crema-70); }
+.stat p a { color: var(--crema); text-decoration: underline; text-underline-offset: 3px; }
+.stat > div { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.stat .btn { min-height: 50px; padding: 0 12px; } .stat .btn.no { background: var(--crema); }
+.stat-x { position: absolute; top: 8px; right: 8px; width: 44px; height: 44px; font-size: 16px; color: var(--crema-70); }
+@media (min-width: 760px) { .stat { left: auto; right: 24px; bottom: 24px; width: 430px; padding: 26px; } }
+body.locked .stat { visibility: hidden; }
+body:has(.stat) .dock { transform: translate(-50%, 160%); visibility: hidden; }
+.scelte { text-decoration: underline; text-underline-offset: 3px; }
+
 /* ===================== Pagine interne ===================== */
 .page-head { padding: calc(var(--nav-h) + clamp(56px, 8vw, 128px)) 0 clamp(48px, 6vw, 96px); }
 .page-head h1 { font-size: clamp(54px, 10.6vw, 172px); line-height: .92; letter-spacing: -.04em; margin-left: -.02em; }
